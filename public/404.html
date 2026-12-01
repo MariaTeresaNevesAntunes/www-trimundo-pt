@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A abrir a página | TriMundo</title>
+    <meta name="robots" content="noindex" />
+    <script>
+      // GitHub Pages serves this file for unknown paths. Keep the full URL
+      // in a root-page query so index.html can restore it before React starts.
+      (function () {
+        var location = window.location;
+        if (location.pathname === '/') return;
+        var route = location.pathname + location.search + location.hash;
+        location.replace('/?__trimundo_spa=' + encodeURIComponent(route));
+      })();
+    </script>
+  </head>
+  <body>
+    <noscript>Ativa o JavaScript para abrir esta página ou <a href="/">volta à página inicial</a>.</noscript>
+  </body>
+</html>

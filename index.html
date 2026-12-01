@@ -3,6 +3,21 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // Restore a GitHub Pages 404 redirect before BrowserRouter starts.
+      (function () {
+        var prefix = '?__trimundo_spa=';
+        if (window.location.search.indexOf(prefix) !== 0) return;
+        try {
+          var route = decodeURIComponent(window.location.search.slice(prefix.length));
+          if (route.charAt(0) === '/' && route.charAt(1) !== '/') {
+            window.history.replaceState(null, '', route);
+          }
+        } catch (error) {
+          // Leave malformed URLs untouched rather than blocking the app.
+        }
+      })();
+    </script>
     
     <title>TriMundo — Trigonometria Interativa e Visual para Estudantes</title>
     <meta name="description" content="Aprende trigonometria de forma clara e interativa. Exercícios práticos, história, conceitos fundamentais, ângulos notáveis, identidades e aplicações no mundo real." />

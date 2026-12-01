@@ -6,3 +6,4 @@
 - Main nav shows the full bar only from `xl`; below that it is the hamburger menu. Why: 12 items do not fit narrower screens.
 - Tests: Vitest 3 (`bunx vitest run`); Vitest 4+ needs Vite 6+, this project is on Vite 5.
 - Every new educational page: `<SEO>` with title `[Page Name] | TriMundo`, Article + FAQPage JSON-LD, and an entry in `public/sitemap.xml`.
+- GitHub Pages deep links use `public/404.html` to encode the full route into a root-page query and an early `index.html` script to restore it before React starts; keep this root-domain fallback independent of Lovable's built-in SPA routing.
