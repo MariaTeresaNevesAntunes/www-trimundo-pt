@@ -14,13 +14,15 @@ const Navigation = () => {
     { path: '/angulos-notaveis', label: 'Ângulos Notáveis' },
     { path: '/identidades', label: 'Identidades' },
     { path: '/limites-trigonometricos', label: 'Limites' },
+    { path: '/geometria', label: 'Geometria' },
     { path: '/exercicios', label: 'Exercícios' },
     { path: '/aplicacoes', label: 'Aplicações' },
     { path: '/artigos', label: 'Artigos' },
     { path: '/glossario', label: 'Glossário' },
   ];
 
-  const isActivePath = (path: string) => location.pathname === path;
+  const isActivePath = (path: string) =>
+    location.pathname === path || (path !== '/' && location.pathname.startsWith(`${path}/`));
 
   return (
     <nav className="bg-card/95 backdrop-blur-sm border-b border-border/50 sticky top-0 z-50">
@@ -38,12 +40,12 @@ const Navigation = () => {
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center gap-8">
+          <div className="hidden xl:flex items-center gap-3 2xl:gap-5">
             {navItems.map((item) => (
               <Link
                 key={item.path}
                 to={item.path}
-                className={`font-medium transition-all duration-300 hover:text-primary relative ${
+                className={`text-sm 2xl:text-base whitespace-nowrap font-medium transition-all duration-300 hover:text-primary relative ${
                   isActivePath(item.path)
                     ? 'text-primary after:absolute after:bottom-[-6px] after:left-0 after:w-full after:h-0.5 after:bg-primary after:rounded-full'
                     : 'text-muted-foreground hover:scale-105'
@@ -59,7 +61,7 @@ const Navigation = () => {
             onClick={() => setIsOpen(!isOpen)}
             aria-label={isOpen ? 'Fechar menu de navegação' : 'Abrir menu de navegação'}
             aria-expanded={isOpen}
-            className="md:hidden p-2 text-foreground hover:text-primary transition-colors"
+            className="xl:hidden p-2 text-foreground hover:text-primary transition-colors"
           >
             {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
@@ -67,7 +69,7 @@ const Navigation = () => {
 
         {/* Mobile Navigation */}
         {isOpen && (
-          <div className="md:hidden py-4 border-t border-border/50 animate-slide-up">
+          <div className="xl:hidden py-4 border-t border-border/50 animate-slide-up">
             {navItems.map((item) => (
               <Link
                 key={item.path}

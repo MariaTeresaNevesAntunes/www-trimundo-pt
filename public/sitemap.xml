@@ -78,6 +78,24 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www-trimundo-pt.lovable.app/geometria</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www-trimundo-pt.lovable.app/geometria/angulos-paralelas</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www-trimundo-pt.lovable.app/geometria/triangulos</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://www-trimundo-pt.lovable.app/sobre</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>

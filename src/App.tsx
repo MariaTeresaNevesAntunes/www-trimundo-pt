@@ -23,6 +23,9 @@ import TesteContraste from "./pages/TesteContraste";
 import Artigos from "./pages/Artigos";
 import ArtigoDetalhe from "./pages/ArtigoDetalhe";
 import Glossario from "./pages/Glossario";
+import Geometria from "./pages/geometria/Geometria";
+import AngulosParalelas from "./pages/geometria/AngulosParalelas";
+import Triangulos from "./pages/geometria/Triangulos";
 import NotFound from "./pages/NotFound";
 import CookieConsent from "./components/CookieConsent";
 
@@ -54,6 +57,9 @@ const App = () => (
           <Route path="/artigos" element={<Artigos />} />
           <Route path="/artigos/:slug" element={<ArtigoDetalhe />} />
           <Route path="/glossario" element={<Glossario />} />
+          <Route path="/geometria" element={<Geometria />} />
+          <Route path="/geometria/angulos-paralelas" element={<AngulosParalelas />} />
+          <Route path="/geometria/triangulos" element={<Triangulos />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>

@@ -17,7 +17,10 @@ import {
   BookOpen,
   TrendingUp,
   GraduationCap,
-  CheckCircle
+  CheckCircle,
+  Ruler,
+  Triangle,
+  Trophy
 } from 'lucide-react';
 
 const Home = () => {
@@ -197,6 +200,47 @@ const Home = () => {
                   link="/exercicios"
                   delay={0.7}
                 />
+              </div>
+            </div>
+          </section>
+
+          {/* Geometria */}
+          <section className="py-20">
+            <div className="container mx-auto px-4">
+              <div className="text-center mb-12">
+                <h2 className="heading-lg text-gradient mb-4">Novo: Geometria</h2>
+                <p className="text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
+                  As bases da trigonometria, explicadas com figuras e exemplos resolvidos: ângulos, retas paralelas e triângulos.
+                </p>
+              </div>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+                <ConceptCard
+                  title="Ângulos e Retas Paralelas"
+                  description="Classifica ângulos e descobre os ângulos correspondentes, alternos internos e alternos externos."
+                  icon={<Ruler className="w-6 h-6" />}
+                  color="blue"
+                  link="/geometria/angulos-paralelas"
+                  delay={0.1}
+                />
+                <ConceptCard
+                  title="Triângulos e Classificação"
+                  description="Equilátero, isósceles ou escaleno? Aprende a classificar triângulos e as suas propriedades fundamentais."
+                  icon={<Triangle className="w-6 h-6" />}
+                  color="green"
+                  link="/geometria/triangulos"
+                  delay={0.2}
+                />
+                <ConceptCard
+                  title="Jogo: Mestre dos Triângulos"
+                  description="25 perguntas, três níveis de dificuldade e explicação imediata de cada resposta. Quantos pontos consegues?"
+                  icon={<Trophy className="w-6 h-6" />}
+                  color="orange"
+                  link="/geometria/triangulos#mestre-dos-triangulos"
+                  delay={0.3}
+                />
+              </div>
+              <div className="text-center mt-8">
+                <Link to="/geometria" className="btn-primary inline-block">Ver a secção de Geometria</Link>
               </div>
             </div>
           </section>
