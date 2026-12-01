@@ -7,3 +7,4 @@
 - Tests: Vitest 3 (`bunx vitest run`); Vitest 4+ needs Vite 6+, this project is on Vite 5.
 - Every new educational page: `<SEO>` with title `[Page Name] | TriMundo`, Article + FAQPage JSON-LD, and an entry in `public/sitemap.xml`.
 - GitHub Pages deep links use `public/404.html` to encode the full route into a root-page query and an early `index.html` script to restore it before React starts; keep this root-domain fallback independent of Lovable's built-in SPA routing.
+- GitHub Pages deploys via `.github/workflows/deploy.yml` (`npm ci && npm run build`, publishes `dist`). After any dependency change made with bun, also refresh `package-lock.json` (`npm install --package-lock-only --ignore-scripts`) and keep peer ranges npm-resolvable. Why: `npm ci` fails on a stale or conflicting lockfile.
